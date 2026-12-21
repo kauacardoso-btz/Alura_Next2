@@ -7,18 +7,19 @@ capabilities {
 
 model User {
   id        Int                @id @default(autoincrement())
-  email     String             @unique
-  username  String?
-  name      String?
+  username  String @unique
+  name      String 
+  avatar String
   posts     Post[]
-  createdAt DateTime           @default(now()) @onCreate(now())
-  updatedAt temporal.UpdatedAt
 }
 
 model Post {
   id        Int                @id @default(autoincrement())
+  cover String
+  slug String @unique
+  body String
+  markdown String
   title     String
-  content   String?
   author    User               @relation(fields: [authorId], references: [id])
   authorId  Int
   createdAt DateTime           @default(now()) @onCreate(now())

@@ -29,6 +29,6 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
-    "prisma": "8.0.0-rc.45"
+    "prisma": "^8.0.0-rc.45"
   }
 }
