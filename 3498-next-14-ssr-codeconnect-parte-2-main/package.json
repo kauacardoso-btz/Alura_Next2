@@ -29,6 +29,8 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
-    "prisma": "^8.0.0-rc.45"
+    "@types/react": "19.3.4",
+    "prisma": "^8.0.0-rc.45",
+    "typescript": "5.9.3"
   }
 }
